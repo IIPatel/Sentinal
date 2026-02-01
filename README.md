@@ -1,11 +1,15 @@
-<div align="center">
+# SENTINAL 🛡️
+**Autonomous Reliability & FMEA Engine | Powered by Google Gemini 3**
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+[![Built with Gemini](https://img.shields.io/badge/AI-Gemini_3_Pro-blue?style=flat&logo=google)](https://deepmind.google/technologies/gemini/)
+[![Status](https://img.shields.io/badge/Status-Prototype_v1.0-green)]()
 
-  <h1>Built with AI Studio</h2>
+Sentinal transforms technical diagrams (P&IDs, Blueprints, Photos) into industry-standard **Failure Mode & Effects Analysis (FMEA)** audits using Physics-Informed Reasoning.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+![Sentinal Demo Dashboard](./screenshots/dashboard_nuclear.png)
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+## 🚀 Key Features
+*   **Context-Aware Reasoning:** Switches logic between **Nuclear**, **Automotive**, **Medical**, and **General** industries using the Thinking Model.
+*   **Reactive Risk Matrix:** Visualizes standard ISO 31010 Risk Landscapes with dual-coding (Shapes + Colors) for accessibility.
+*   **Physics Root Cause Analysis:** Distinguishes between Failure *Symptoms* and Physics *Triggers*.
+*   **Residual Risk Simulation:** "Ghost Dot" visualization allows engineers to simulate repairs and see predicted risk reduction.
