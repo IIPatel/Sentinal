@@ -6,8 +6,6 @@
 
 Sentinal transforms technical diagrams (P&IDs, Blueprints, Photos) into industry-standard **Failure Mode & Effects Analysis (FMEA)** audits using Physics-Informed Reasoning.
 
-[![Sentinal Demo Dashboard](https://youtu.be/POjIdQSN7A4)
-
 ## 🚀 Key Features
 *   **Context-Aware Reasoning:** Switches logic between **Nuclear**, **Automotive**, **Medical**, and **General** industries using the Thinking Model.
 *   **Reactive Risk Matrix:** Visualizes standard ISO 31010 Risk Landscapes with dual-coding (Shapes + Colors) for accessibility.
